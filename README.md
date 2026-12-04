@@ -46,4 +46,3 @@
 **Tools:** Excel (structured table references, Solver, sensitivity analysis).
 ### Files Included
 * `TCO_Supplier_Optimiser.xlsx` — Full TCO calculation model, executive summary chart, and Excel Solver Sensitivity Report.
-![Model Preview](preview.png)
