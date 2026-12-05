@@ -6,6 +6,10 @@
 
 > All supplier data is illustrative, built to practise the method. These are not real vendor quotes.
 
+## Model overview
+![TCO model: assumptions, supplier table and optimised allocation](images/tco-model.png)
+*Excel model with Solver result. Supplier data is illustrative.*
+
 ## Approach
 1. **True TCO per unit** for each supplier: base price + freight + tariff + quality risk cost (base price x defect rate x a 1.5x penalty multiplier).
 2. **Optimisation** in Excel Solver (Simplex LP): minimise total annual spend, subject to allocations summing to 100%, no supplier above 60%, and no supplier below 10%.
