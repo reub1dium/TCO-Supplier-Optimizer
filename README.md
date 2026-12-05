@@ -7,7 +7,7 @@
 > All supplier data is illustrative, built to practise the method. These are not real vendor quotes.
 
 ## Model overview
-![TCO model: assumptions, supplier table and optimised allocation](images/tco-model.png)
+![TCO model: assumptions, supplier table and optimised allocation](tco-model.png)
 *Excel model with Solver result. Supplier data is illustrative.*
 
 ## Approach
